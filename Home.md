@@ -34,11 +34,10 @@ https://microservices.io/patterns/server-side-discovery.html
 
 If your Java version is 11, you will get JAXB errors as JAXB removed from JDK from Java 10 onwards.
 
-`java.lang.TypeNotPresentException: Type javax.xml.bind.JAXBContext not present
+`java.lang.TypeNotPresentException: Type javax.xml.bind.JAXBContext not present  
 	at java.base/sun.reflect.generics.factory.CoreReflectionFactory.makeNamedType(CoreReflectionFactory.java:117) ~[na:na]
 	at java.base/sun.reflect.generics.visitor.Reifier.visitClassTypeSignature(Reifier.java:125) ~[na:na]
-	at java.base/sun.reflect.generics.tree.ClassTypeSignature.accept(ClassTypeSignature.java:49) ~[na:na]
-`  
+	at java.base/sun.reflect.generics.tree.ClassTypeSignature.accept(ClassTypeSignature.java:49) ~[na:na]`  
 
 You need to add the following dependencies below
 
