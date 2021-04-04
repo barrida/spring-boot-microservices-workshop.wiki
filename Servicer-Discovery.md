@@ -27,5 +27,6 @@ https://microservices.io/patterns/client-side-discovery.html
 1. The client makes a request to a service via a discovery server
 2. The discovery server queries the service registry and routes each request to an available service instance
 
+
 https://microservices.io/patterns/server-side-discovery.html
 
