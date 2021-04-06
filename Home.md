@@ -33,7 +33,7 @@ https://microservices.io/patterns/client-side-discovery.html
 
 https://microservices.io/patterns/server-side-discovery.html
 
-# Eureka Service Discovery
+## Eureka Service Discovery
 
 If your Java version is 11, you will get JAXB errors as JAXB removed from JDK from Java 10 onwards.
 
@@ -61,7 +61,7 @@ You need to add the following dependencies below
 		</dependency>
 `
 
-# Solution for slow microservice
+# Solutions for slow microservice
 
 ## Timeout
 If one of your microservices is slow, you can add a timeout to your rest template. however, it doesn't fully solve the issue.
