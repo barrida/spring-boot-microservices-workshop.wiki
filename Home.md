@@ -1,3 +1,6 @@
+# Introduction
+
+Notes from Spring Boot Microservices workjshoop by [Java Brains](https://www.youtube.com/c/JavaBrainsChannel)
 
 # Service Discovery
 
@@ -57,3 +60,17 @@ You need to add the following dependencies below
 			<version>1.1.1</version>
 		</dependency>
 `
+
+# Solution for slow microservice
+
+## Timeout
+If one of your microservices is slow, you can add a timeout to your rest template. however, it doesn't fully solve the issue.
+
+	@LoadBalanced
+	@Bean
+	public RestTemplate getRestTemplate() {
+		HttpComponentsClientHttpRequestFactory clientHttpRequestFactory = new HttpComponentsClientHttpRequestFactory();
+		clientHttpRequestFactory.setConnectTimeout(3000);
+		return  new RestTemplate(clientHttpRequestFactory);
+	}
+## Circuit breaker pattern
