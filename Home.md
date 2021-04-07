@@ -74,3 +74,15 @@ If one of your microservices is slow, you can add a timeout to your rest templat
 		return  new RestTemplate(clientHttpRequestFactory);
 	}
 ## Circuit breaker pattern
+
+You have applied the Microservice architecture. Services sometimes collaborate when handling requests. When one service synchronously invokes another there is always the possibility that the other service is unavailable or is exhibiting such high latency it is essentially unusable. Precious resources such as threads might be consumed in the caller while waiting for the other service to respond. This might lead to resource exhaustion, which would make the calling service unable to handle other requests. The failure of one service can potentially cascade to other services throughout the application [[reference](https://microservices.io/patterns/reliability/circuit-breaker.html)]
+
+### Circuit breaker parameters
+
+TBW
+
+### What to do when a circuit breaks?
+
+* Throw an error - not a good idea
+* Return a fallback "default" response - better than throwing an error but not an ideal option
+* Cache previous responses and use when possible - this would the best way to handle circuit breaks
