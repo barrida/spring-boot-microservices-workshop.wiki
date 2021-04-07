@@ -107,7 +107,7 @@ You have applied the Microservice architecture. Services sometimes collaborate w
 
 * Add @EnableCircuitBreaker to the application class
 * Add @HystrixCommand to the methods that need circuit breaker
-* configure Hystrix behaviour
+* Configure Hystrix behaviour
 
 
 
