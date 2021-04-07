@@ -86,3 +86,12 @@ TBW
 * Throw an error - not a good idea
 * Return a fallback "default" response - better than throwing an error but not an ideal option
 * Cache previous responses and use when possible - this would the best way to handle circuit breaks
+
+
+This pattern has the following benefits:  
+
+Services handle the failure of the services that they invoke  
+
+This pattern has the following issues:  
+
+It is challenging to choose timeout values without creating false positives or introducing excessive latency.
