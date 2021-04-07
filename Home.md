@@ -77,12 +77,12 @@ If one of your microservices is slow, you can add a timeout to your rest templat
 
 You have applied the Microservice architecture. Services sometimes collaborate when handling requests. When one service synchronously invokes another there is always the possibility that the other service is unavailable or is exhibiting such high latency it is essentially unusable. Precious resources such as threads might be consumed in the caller while waiting for the other service to respond. This might lead to resource exhaustion, which would make the calling service unable to handle other requests. The failure of one service can potentially cascade to other services throughout the application [[reference](https://microservices.io/patterns/reliability/circuit-breaker.html)]
 
-**This pattern has the following benefits:  **
+**This pattern has the following benefits**
 
 * Services handle the failure of the services that they invoke  
 * Automatic recovery 
 
-**This pattern has the following issues:  **
+**This pattern has the following issues**
 
 * It is challenging to choose timeout values without creating false positives or introducing excessive latency.
 
