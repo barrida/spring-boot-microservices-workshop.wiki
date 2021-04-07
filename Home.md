@@ -97,5 +97,18 @@ You have applied the Microservice architecture. Services sometimes collaborate w
 * Netflix has created a library called Hystrix that implements the circuit breaker pattern. 
 * A service failure in the lower level of services can cause cascading failure all the way up to the user. Having an open circuit stops cascading failures and allows overwhelmed or failing services time to recover. [[reference](https://cloud.spring.io/spring-cloud-netflix/multi/multi__circuit_breaker_hystrix_clients.html)]
 
+## Adding Hystrix to a Spring Boot app
+* Add `spring-cloud-starter-netflix-hystrix` pom dependency
+
+		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-starter-netflix-hystrix</artifactId>
+		</dependency>
+
+* Add @EnableCircuitBreaker to the application class
+* Add @HystrixCommand to the methods that need circuit breaker
+* configure Hystrix behaviour
+
+
 
 
